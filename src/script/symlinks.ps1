@@ -27,7 +27,7 @@ if (-not (Test-Path $env:GITHUB_DIR)) {
 }
 
 if (-not $ConfigPath) {
-    $ConfigPath = "$env:GITHUB_DIR\.config"
+    $ConfigPath = "$env:GITHUB_DIR\dotfiles-config"
 }
 
 # Display script execution details
@@ -82,167 +82,167 @@ function EnsureParentDirectoryExists {
 $symlinks = @(
     [PSCustomObject]@{
         Link   = "C:\Program Files\Nilesoft Shell\imports"
-        Target = "$ConfigPath\nilesoft-shell\imports"
+        Target = "$ConfigPath\windows\nilesoft-shell\imports"
     }
     [PSCustomObject]@{
         Link   = "C:\Program Files\Nilesoft Shell\themes"
-        Target = "$ConfigPath\nilesoft-shell\themes"
+        Target = "$ConfigPath\windows\nilesoft-shell\themes"
     }
     [PSCustomObject]@{
         Link   = "C:\Program Files\Nilesoft Shell\shell.nss"
-        Target = "$ConfigPath\nilesoft-shell\shell.nss"
+        Target = "$ConfigPath\windows\nilesoft-shell\shell.nss"
     }
     [PSCustomObject]@{
         Link   = "C:\Program Files (x86)\K-Lite Codec Pack\MPC-HC64\Toolbars"
-        Target = "$ConfigPath\toolbars"
+        Target = "$ConfigPath\windows\toolbars"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\.bash_profile"
-        Target = "$ConfigPath\bash\.bash_profile"
+        Target = "$ConfigPath\shared\bash\.bash_profile"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\.bashrc"
-        Target = "$ConfigPath\bash\.bashrc"
+        Target = "$ConfigPath\shared\bash\.bashrc"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\.gitconfig"
-        Target = "$ConfigPath\git\.gitconfig"
+        Target = "$ConfigPath\shared\git\.gitconfig"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\.config\fastfetch"
-        Target = "$ConfigPath\fastfetch"
+        Target = "$ConfigPath\shared\fastfetch"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\.config\komorebi"
-        Target = "$ConfigPath\komorebi"
+        Target = "$ConfigPath\windows\komorebi"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\.config\yasb"
-        Target = "$ConfigPath\yasb"
+        Target = "$ConfigPath\windows\yasb"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\.config\posh"
-        Target = "$ConfigPath\posh"
+        Target = "$ConfigPath\shared\posh"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Local\Blender Launcher\Blender Launcher.ini"
-        Target = "$ConfigPath\blender-launcher\Blender Launcher.ini"
+        Target = "$ConfigPath\windows\blender-launcher\Blender Launcher.ini"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Local\Packages\EyuelEngida.omniclip_z0hs4p09nm9p2\LocalCache\Roaming\com.eyuel-engida.omniclip\desktop-settings.json"
-        Target = "$ConfigPath\omni-clip\desktop-settings.json"
+        Target = "$ConfigPath\windows\omni-clip\desktop-settings.json"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Local\Packages\EyuelEngida.omniclip_z0hs4p09nm9p2\LocalCache\Roaming\com.eyuel-engida.omniclip\omniclip.db"
-        Target = "$ConfigPath\omni-clip\omniclip.db"
+        Target = "$ConfigPath\windows\omni-clip\omniclip.db"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Local\Packages\28017CharlesMilette.TranslucentTB_v826wp6bftszj\RoamingState\settings.json"
-        Target = "$ConfigPath\translucenttb\settings.json"
+        Target = "$ConfigPath\windows\translucenttb\settings.json"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Local\Packages\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\LocalState\settings.json"
-        Target = "$ConfigPath\winget\settings.json"
+        Target = "$ConfigPath\windows\winget\settings.json"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json"
-        Target = "$ConfigPath\windows-terminal\settings.json"
+        Target = "$ConfigPath\windows\windows-terminal\settings.json"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\Everything"
-        Target = "$ConfigPath\everything"
+        Target = "$ConfigPath\windows\everything"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\Explorer-Dialog-Path-Selector"
-        Target = "$ConfigPath\explorer-dialog-path-selector"
+        Target = "$ConfigPath\windows\explorer-dialog-path-selector"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\FlowLauncher"
-        Target = "$ConfigPath\flow-launcher"
+        Target = "$ConfigPath\windows\flow-launcher"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\Blast"
-        Target = "$ConfigPath\blast"
+        Target = "$ConfigPath\windows\blast"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\Notepad++"
-        Target = "$ConfigPath\notepad++"
+        Target = "$ConfigPath\windows\notepad++"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\pooi.moe"
-        Target = "$ConfigPath\pooi.moe"
+        Target = "$ConfigPath\windows\pooi.moe"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\PureRef"
-        Target = "$ConfigPath\pureref"
+        Target = "$ConfigPath\windows\pureref"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\qBittorrent"
-        Target = "$ConfigPath\qbittorrent"
+        Target = "$ConfigPath\windows\qbittorrent"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\vlc"
-        Target = "$ConfigPath\vlc"
+        Target = "$ConfigPath\windows\vlc"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\Code\User\snippets"
-        Target = "$ConfigPath\code\snippets"
+        Target = "$ConfigPath\windows\code\snippets"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\Code\User\settings.json"
-        Target = "$ConfigPath\code\settings.json"
+        Target = "$ConfigPath\windows\code\settings.json"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\Code\User\keybindings.json"
-        Target = "$ConfigPath\code\keybindings.json"
+        Target = "$ConfigPath\windows\code\keybindings.json"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\Adobe\Adobe Photoshop 2023"
-        Target = "$ConfigPath\adobe-photoshop-2023"
+        Target = "$ConfigPath\windows\adobe-photoshop-2023"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\HandBrake"
-        Target = "$ConfigPath\handbrake"
+        Target = "$ConfigPath\windows\handbrake"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\TeraCopy"
-        Target = "$ConfigPath\teracopy"
+        Target = "$ConfigPath\windows\teracopy"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\Documents\PowerShell"
-        Target = "$ConfigPath\powershell"
+        Target = "$ConfigPath\windows\powershell"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\Documents\WindowsPowerShell"
-        Target = "$ConfigPath\windows-powershell"
+        Target = "$ConfigPath\windows\windows-powershell"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\Direct Folders"
-        Target = "$ConfigPath\direct-folders"
+        Target = "$ConfigPath\windows\direct-folders"
     }
     [PSCustomObject]@{
         Link   = "$env:ProgramData\Windhawk"
-        Target = "$ConfigPath\windhawk"
+        Target = "$ConfigPath\windows\windhawk"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\Henry++"
-        Target = "$ConfigPath\henry++"
+        Target = "$ConfigPath\windows\henry++"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Local\FileConverter"
-        Target = "$ConfigPath\file-converter"
+        Target = "$ConfigPath\windows\file-converter"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Local\lazygit"
-        Target = "$ConfigPath\lazygit"
+        Target = "$ConfigPath\shared\lazygit"
     }
     [PSCustomObject]@{
         Link   = "$env:USERPROFILE\AppData\Roaming\Ubisoft"
-        Target = "$ConfigPath\ubisoft"
+        Target = "$ConfigPath\windows\ubisoft"
     }
     # [PSCustomObject]@{
     #     Link   = "$env:USERPROFILE\AppData\Roaming\mpv.net"
-    #     Target = "$ConfigPath\mpv.net"
+    #     Target = "$ConfigPath\windows\mpv.net"
     # }
 
     # Symlink in another location
